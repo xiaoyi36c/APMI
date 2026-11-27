@@ -1,7 +1,7 @@
 # APMI — Azur Promilia Model Importer
 
 《蓝色星原：旅谣》（Azur Promilia）的模型导入器包：APMIv1 INI 框架 + 模组目录，
-由 **APManager**（配套模组管理器）通过 H3DLoader 注入器加载，游戏目录零文件。
+由 **APManager**（配套模组管理器）通过内置原生注入器加载，游戏目录零文件。
 
 > ⚠️ 游戏带有 ACE 反作弊，使用存在封号风险，请自行评估。
 
@@ -35,5 +35,6 @@ Mods/            模组目录（递归加载，DISABLED_ 前缀 = 停用）
 ## 来源与许可
 
 框架 fork 自 EFMI（终末地 Model Importer，XXMI 生态）并完成自有化改名
-（`namespace = APMIv1`）。运行时引擎 `d3d11.dll` 为 3DMigoto 1.4.9 fork
-编译版。派生代码遵循 [GPLv3](LICENSE)。
+（`namespace = APMIv1`）。运行时引擎 `d3d11.dll` 为 XXMI Libs 1.3.3
+（3DMigoto fork 编译版，需 ≥1.3.3 才支持框架的 `SnapshotInitialTextures`、
+`ps->srv_*` 特性）。派生代码遵循 [GPLv3](LICENSE)。
