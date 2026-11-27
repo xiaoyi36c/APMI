@@ -1,0 +1,13 @@
+# 3DMigoto 运行时产物（运行/狩猎时生成，不入库）
+ShaderFixes/
+*.txt
+log_*.log
+d3d11.dll
+d3d11_hid.dll
+Loader.exe
+*.loader.log
+d3dx_user.ini
+
+# 系统文件
+Thumbs.db
+Desktop.ini
