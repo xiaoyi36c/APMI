@@ -1,6 +1,6 @@
 # APMI — Azur Promilia Model Importer
 
-《蓝色星原：旅谣》的模型导入器包（APMIv1 INI 框架 + 模组目录），由 APManager 通过内置注入器加载，游戏目录零文件。
+《蓝色星原：旅谣》的模型导入器包，由 APManager 通过内置注入器加载。
 
 > ⚠️ 游戏带有 ACE 反作弊，使用存在封号风险，请自行评估。
 
