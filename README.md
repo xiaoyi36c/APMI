@@ -8,7 +8,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `d3dx.ini` | 3DMigoto 配置（引入 `Core\APMI\main.ini` 与 `Mods`） |
+| `d3dx.ini` | 3DMigoto 配置 |
 | `Core/APMI/` | APMIv1 核心框架 |
-| `Core/Debugger/` | 内置调试器（可选，`d3dx.ini` 中取消注释启用） |
-| `Mods/` | 模组目录（递归加载，`DISABLED_` 前缀 = 停用） |
+| `Core/Debugger/` | 内置调试器 |
+| `Mods/` | 模组目录 |
